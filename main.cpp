@@ -1,9 +1,11 @@
-#include <iostream>
-#include "math_utils.h"
+// main.cpp
+import math;        // Loads the compiled interface of the 'math' module
+#include <iostream> // You can still mix legacy headers with modules!
 
-int main(int, char **)
+int main()
 {
-    std::cout << "Hello, from cpp-dev!\n";
-    std::cout << "2 + 3 = " << add(2, 3) << "\n";
-    std::cout << "5! = " << factorial(5) << "\n";
+    std::cout << add(5, 5) << "\n"; // Works fine!
+
+    // std::cout << internal_helper(); // ERROR: internal_helper is not visible here.
+    return 0;
 }
