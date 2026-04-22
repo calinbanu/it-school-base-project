@@ -1,9 +1,13 @@
 #include <iostream>
-#include "math_utils.h"
 
-int main(int, char **)
+int main(int argc, char **argv)
 {
-    std::cout << "Hello, from cpp-dev!\n";
-    std::cout << "2 + 3 = " << add(2, 3) << "\n";
-    std::cout << "5! = " << factorial(5) << "\n";
+    std::cout << "argc: " << argc << std::endl;
+
+    for (int i = 0; i < argc; i++)
+    {
+        std::cout << argv[i] << std::endl;
+    }
+
+    return 0;
 }
